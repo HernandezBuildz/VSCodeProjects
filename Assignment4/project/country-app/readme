@@ -1,0 +1,31 @@
+# Country Management System (TypeScript)
+
+This project is my Module 4 Assignment, where the goal was to build a small
+TypeScript application that manages different types of countries.
+
+The app uses:
+- Interfaces  
+- Classes  
+- Type predicates  
+- Type assertions  
+- DOM rendering  
+
+## What the App Does
+- Creates three types of countries:
+  - RainyCountry
+  - SnowyCountry
+  - IslandCountry
+- Builds a single mixed list of all countries (given in the assignment)
+- Filters out only SnowyCountry objects using a type predicate
+- Calculates the total snow level across all snowy countries
+- Displays:
+  - All countries
+  - Snowy countries only
+  - Total annual snow
+
+## How to Run It
+1. Make sure you're in the `country-app` folder.
+2. Install dependencies:
+   ```bash
+   npm install
+

@@ -1,0 +1,145 @@
+/* General reset – just clearing spacing so the browser doesn't cause layout headaches */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header layout using flex so stuff stays spaced nicely */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #234;
+    padding: 1rem;
+    color: white;
+}
+
+/* Styling links in the header nav */
+.main-nav a {
+    margin-left: 1rem;
+    text-decoration: none;
+    color: #cce;
+    font-weight: 500;
+}
+
+/* Hover effect – basically “spots the mouse” and changes color */
+.main-nav a:hover {
+    color: white;
+}
+
+/* Attribute selector – this picks the “important” nav link */
+.main-nav a[data-important="true"] {
+    font-weight: bold;
+    border-bottom: 2px solid white;
+}
+
+/* Section title – just making it stand out more so it doesn't look weak */
+.section-title {
+    font-size: 1.8rem;
+    margin: 1rem 0 2rem;
+    border-left: 6px solid #234;
+    padding-left: 1rem;
+}
+
+/* Main area with the projects – grid handles auto layout for desktop and mobile */
+.projects {
+    padding: 2rem;
+
+    /* CSS Grid makes life easier so we don’t manually place everything */
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+/* Each project is clickable and styled like a card */
+.project {
+    display: block;
+    background: #e3eaf3;
+    padding: 1.5rem;
+    border-radius: 10px;
+    color: #222;
+    text-decoration: none;
+    position: relative;
+    transition: transform 0.2s, background 0.2s;
+}
+
+/* Cute star in the top right – added with a pseudo element so no extra HTML */
+.project::before {
+    content: "★";
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    color: gold;
+}
+
+/* Using nth-child just to prove we know it – second project looks slightly diff */
+.project:nth-child(2) {
+    background: #d7e6ff;
+}
+
+/* Hover animation – lifts the card a bit to look more interactive */
+.project:hover {
+    background: #cddaf3;
+    transform: translateY(-3px);
+}
+
+/* Fullscreen modal base – normally hidden until someone clicks a project */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+/* This makes the modal appear when its ID matches the URL (#whatever) */
+.modal:target {
+    display: flex;
+}
+
+/* The modal box itself */
+.modal-content {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 600px;
+    width: 100%;
+    position: relative;
+}
+
+/* Close button in the modal – nothing fancy */
+.close {
+    text-decoration: none;
+    color: #333;
+    font-size: 1.2rem;
+    font-weight: bold;
+    position: absolute;
+    top: 15px;
+    right: 20px;
+}
+
+/* Focus outline for accessibility – helps keyboard users know where they are */
+.main-nav a:focus {
+    outline: 2px dashed yellow;
+}
+
+/* Footer also using flex layout like the header */
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    background: #234;
+    color: white;
+}
+
+/* Mobile tweaks – stack footer content when screens are small */
+@media screen and (max-width: 800px) {
+    .site-footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+}

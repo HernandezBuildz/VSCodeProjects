@@ -1,0 +1,17 @@
+# Node / React junk we don't commit
+**/node_modules/
+**/dist/
+**/build/
+**/.cache/
+*.log
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+.idea/
+.vscode/
+
+# Optional: if you want to ignore zips, uncomment this
+# *.zip

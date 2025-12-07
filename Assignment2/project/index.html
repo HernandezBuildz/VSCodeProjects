@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Drag & Drop JSON Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Drag & Drop JSON Demo</h1>
+    <p class="sub">Load JSON → show list → drag items to the right box</p>
+    <!-- status line so I know what's going on -->
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+  </header>
+
+  <main class="grid">
+    <!-- left side = everything mixed together -->
+    <section class="panel">
+      <h2>All Items <span id="count-all" class="badge">0</span></h2>
+      <div id="list-box" class="items" role="list"></div>
+    </section>
+
+    <!-- right side = two drop zones -->
+    <section class="panel zones">
+      <div class="zone" id="fruit-zone" data-accept="fruit" role="region" tabindex="0">
+        <h2>Fruits <span id="count-fruit" class="badge">0</span></h2>
+        <div class="zone-body" role="list"></div>
+        <p class="hint">Drop fruit here</p>
+      </div>
+
+      <div class="zone" id="veg-zone" data-accept="vegetable" role="region" tabindex="0">
+        <h2>Vegetables <span id="count-veg" class="badge">0</span></h2>
+        <div class="zone-body" role="list"></div>
+        <p class="hint">Drop vegetables here</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

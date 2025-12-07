@@ -1,0 +1,3 @@
+form { display: flex; flex-direction: column; gap: 10px; }
+input, select, button { padding: 8px; }
+#errors ul { margin: 0; padding-left: 18px; color: #b91c1c; }

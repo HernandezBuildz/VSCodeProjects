@@ -1,0 +1,16 @@
+{
+  "fruits": [
+    { "id": 1,  "name": "Apple",   "category": "fruit" },
+    { "id": 2,  "name": "Banana",  "category": "fruit" },
+    { "id": 3,  "name": "Cherry",  "category": "fruit" },
+    { "id": 4,  "name": "Grapes",  "category": "fruit" },
+    { "id": 5,  "name": "Mango",   "category": "fruit" }
+  ],
+  "vegetables": [
+    { "id": 6,  "name": "Carrot",      "category": "vegetable" },
+    { "id": 7,  "name": "Broccoli",    "category": "vegetable" },
+    { "id": 8,  "name": "Spinach",     "category": "vegetable" },
+    { "id": 9,  "name": "Bell Pepper", "category": "vegetable" },
+    { "id": 10, "name": "Onion",       "category": "vegetable" }
+  ]
+}

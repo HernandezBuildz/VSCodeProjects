@@ -1,0 +1,82 @@
+[
+  {
+    "sku": "DRT-001",
+    "name": "Doritos Nacho Cheese (bag)",
+    "qty": 24,
+    "price": 3.99,
+    "description": "Classic nacho cheese tortilla chips, perfect for quick snacks or parties.",
+    "image": "/doritos-nacho.jpg"
+  },
+  {
+    "sku": "BNN-010",
+    "name": "Bananas (bunch)",
+    "qty": 30,
+    "price": 1.49,
+    "description": "Fresh yellow bananas sold by the bunch, great for breakfasts and smoothies.",
+    "image": "/bananas-bunch.jpg"
+  },
+  {
+    "sku": "HPK-006",
+    "name": "Hot Pockets Pepperoni (box)",
+    "qty": 18,
+    "price": 5.49,
+    "description": "Microwaveable pepperoni Hot Pockets for an easy, hot meal in minutes.",
+    "image": "/hot-pockets-pepperoni.jpg"
+  },
+  {
+    "sku": "RMN-012",
+    "name": "Instant Ramen Chicken (pack)",
+    "qty": 60,
+    "price": 0.79,
+    "description": "Instant chicken-flavored ramen packets for fast, budget-friendly meals.",
+    "image": "/ramen-chicken-pack.jpg"
+  },
+  {
+    "sku": "SOD-MDW",
+    "name": "Mountain Dew 20oz Bottle",
+    "qty": 5,
+    "price": 2.19,
+    "description": "20oz bottles of classic Mountain Dew soda, sold cold and ready to drink.",
+    "image": "/mountain-dew-20oz.jpg"
+  },
+  {
+    "sku": "PZA-FRZ",
+    "name": "Frozen Pepperoni Pizza",
+    "qty": 22,
+    "price": 6.99,
+    "description": "Frozen pepperoni pizza with a crispy crust, bakes in under 20 minutes.",
+    "image": "/frozen-pepperoni-pizza.jpg"
+  },
+  {
+    "sku": "ICE-CRM",
+    "name": "Vanilla Ice Cream (1.5qt)",
+    "qty": 16,
+    "price": 4.99,
+    "description": "Creamy vanilla ice cream in a 1.5 quart tub, perfect for dessert night.",
+    "image": "/vanilla-ice-cream.jpg"
+  },
+  {
+    "sku": "NUG-CHK",
+    "name": "Frozen Chicken Nuggets (bag)",
+    "qty": 20,
+    "price": 7.49,
+    "description": "Frozen breaded chicken nuggets in a family-size bag.",
+    "image": "/frozen-chicken-nuggets.jpg"
+  },
+  {
+    "sku": "MAC-CHS",
+    "name": "Boxed Mac & Cheese",
+    "qty": 50,
+    "price": 1.29,
+    "description": "Boxed macaroni and cheese dinner, quick stovetop comfort food.",
+    "image": "/boxed-mac-and-cheese.jpg"
+  },
+  {
+    "sku": "ENG-DRK",
+    "name": "Energy Drink 16oz Can",
+    "qty": 9,
+    "price": 2.79,
+    "description": "16oz canned energy drink to help you power through a long day.",
+    "image": "/energy-drink-16oz.jpg"
+  }
+]
