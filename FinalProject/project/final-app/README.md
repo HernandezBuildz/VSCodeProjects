@@ -11,7 +11,7 @@ The topic is me: my background, skills, coursework, and a few projects I’ve bu
 
 ## Live Demo & Repo
 
-- **Live site:** [https://your-netlify-site-name.netlify.app  ](https://cs601finalprojecthernandez.netlify.app/)
+- **Live site:** https://cs601finalprojecthernandez.netlify.app/
 - **GitHub repo:** https://github.com/HernandezBuildz/VSCodeProjects
 
 (If these change later, I’ll update them here.)
